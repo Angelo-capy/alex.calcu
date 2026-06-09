@@ -4,6 +4,10 @@ import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 
+console.log("Garcia Naranjo Marko Alexander");
+console.error("Garcia Naranjo Marko Alexander");
+console.info("Garcia Naranjo Marko Alexander");
+
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
